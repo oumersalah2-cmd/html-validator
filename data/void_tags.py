@@ -1,0 +1,1 @@
+void_tags = ["br", "hr", "img", "meta", "link", "input"]
